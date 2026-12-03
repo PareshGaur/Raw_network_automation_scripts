@@ -1,3 +1,4 @@
+#This is to test the ssh connectivity between two devices in a virtualized system on the same network
 import getpass
 from fabric import Connection, Config
 
